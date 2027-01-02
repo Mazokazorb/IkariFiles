@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="downloads"
+        android:enabled="true"
+        android:icon="@android:drawable/stat_sys_download_done"
+        android:shortcutShortLabel="@string/shortcut_downloads"
+        android:shortcutLongLabel="@string/shortcut_downloads_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mazokazorb.ikarifiles"
+            android:targetClass="com.mazokazorb.ikarifiles.MainActivity">
+            <extra android:name="open_route" android:value="downloads" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="ftp_client"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_upload"
+        android:shortcutShortLabel="@string/shortcut_ftp_client"
+        android:shortcutLongLabel="@string/shortcut_ftp_client_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mazokazorb.ikarifiles"
+            android:targetClass="com.mazokazorb.ikarifiles.MainActivity">
+            <extra android:name="open_route" android:value="ftp_client" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="ftp_host"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_share"
+        android:shortcutShortLabel="@string/shortcut_ftp_host"
+        android:shortcutLongLabel="@string/shortcut_ftp_host_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mazokazorb.ikarifiles"
+            android:targetClass="com.mazokazorb.ikarifiles.MainActivity">
+            <extra android:name="open_route" android:value="ftp_host" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="favorites"
+        android:enabled="true"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:shortcutShortLabel="@string/shortcut_favorites"
+        android:shortcutLongLabel="@string/shortcut_favorites_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.mazokazorb.ikarifiles"
+            android:targetClass="com.mazokazorb.ikarifiles.MainActivity">
+            <extra android:name="open_route" android:value="favorites" />
+        </intent>
+    </shortcut>
+</shortcuts>

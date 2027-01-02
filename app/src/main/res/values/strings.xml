@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IkariFiles</string>
+    <string name="ftp_notif_channel">FTP Server</string>
+    <string name="ftp_notif_running">FTP Server running at %1$s</string>
+    <string name="ftp_notif_stop">Stop</string>
+    <string name="transfer_notif_channel">Transferências</string>
+    <string name="transfer_notif_channel_desc">Progresso de cópias, downloads e uploads em segundo plano</string>
+    <string name="transfer_notif_working">Processando…</string>
+    <string name="transfer_notif_cancel">Cancelar</string>
+    <string name="transfer_notif_done">Transferência concluída</string>
+    <string name="transfer_notif_failed">Falha na transferência</string>
+    <string name="shortcut_downloads">Downloads</string>
+    <string name="shortcut_downloads_long">Abrir pasta Downloads</string>
+    <string name="shortcut_ftp_client">FTP Cliente</string>
+    <string name="shortcut_ftp_client_long">Abrir Cliente FTP</string>
+    <string name="shortcut_ftp_host">FTP Host</string>
+    <string name="shortcut_ftp_host_long">Abrir Servidor FTP</string>
+    <string name="shortcut_favorites">Favoritos</string>
+    <string name="shortcut_favorites_long">Abrir Favoritos e Tags</string>
+    <string name="widget_ftp_toggle_desc">Ligar/desligar servidor FTP com LED verde</string>
+    <string name="widget_ftp_status_desc">Status FTP, endereço IP:porta e atalho para Host</string>
+    <string name="widget_storage_desc">Espaço livre e atalhos rápidos (Arquivos, Cache, FTP)</string>
+    <string name="widget_music_desc">Mini player de música com anterior, play/pause e próxima</string>
+    <string name="widget_ftp_status_default_title">FTP Host • Desligado</string>
+    <string name="widget_ftp_status_default_sub">Toque no ícone para ligar</string>
+    <string name="widget_action_open">Abrir</string>
+    <string name="widget_ftp_toggle_default">FTP OFF</string>
+    <string name="widget_music_default_title">IkariFiles Música</string>
+    <string name="widget_music_default_sub">Toque para abrir o player</string>
+    <string name="widget_storage_default_title">Armazenamento Interno</string>
+    <string name="widget_storage_default_free">— livre</string>
+    <string name="widget_shortcut_files">Arquivos</string>
+    <string name="widget_shortcut_clean">Limpar Cache</string>
+    <string name="widget_shortcut_ftp">FTP Host</string>
+</resources>
